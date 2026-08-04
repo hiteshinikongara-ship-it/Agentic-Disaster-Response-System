@@ -1,0 +1,579 @@
+/* =====================================================
+   GLOBAL STYLE
+===================================================== */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+body {
+
+    background: #f4f7fb;
+    color: #1f2937;
+    padding-bottom: 30px;
+
+}
+
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+
+header {
+
+    background: linear-gradient(
+        135deg,
+        #1e40af,
+        #0f766e
+    );
+
+    color:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+header h1 {
+
+    font-size:32px;
+    margin-bottom:10px;
+
+}
+
+
+header p {
+
+    font-size:16px;
+    opacity:0.9;
+
+}
+
+
+
+
+
+
+/* =====================================================
+   MAIN DASHBOARD
+===================================================== */
+
+
+.main-dashboard {
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 0.85fr;
+
+    gap:25px;
+
+    padding:25px;
+
+}
+
+
+
+
+.input-card,
+.map-card,
+.section-card {
+
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:
+
+    0 6px 20px rgba(15,23,42,0.08);
+
+
+}
+
+
+
+
+h2 {
+
+    color:#1e3a8a;
+
+    margin-bottom:20px;
+
+    font-size:22px;
+
+}
+
+
+
+
+
+/* =====================================================
+   INPUT SECTION
+===================================================== */
+
+
+label {
+
+    display:block;
+
+    margin-top:15px;
+
+    margin-bottom:6px;
+
+    font-weight:600;
+
+    color:#334155;
+
+}
+
+
+
+input,
+textarea {
+
+
+    width:100%;
+
+    padding:12px 14px;
+
+    border-radius:10px;
+
+    border:1px solid #cbd5e1;
+
+    background:#f8fafc;
+
+    font-size:15px;
+
+    outline:none;
+
+}
+
+
+
+input:focus,
+textarea:focus {
+
+    border-color:#2563eb;
+
+}
+
+
+
+
+.input-grid {
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:15px;
+
+}
+
+
+
+
+
+button {
+
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+button:hover {
+
+    background:#1d4ed8;
+
+}
+
+
+
+
+
+
+
+/* =====================================================
+   MAP
+===================================================== */
+
+
+#map {
+
+
+    height:330px;
+
+    width:100%;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+
+
+.map-info {
+
+
+    display:flex;
+
+    justify-content:space-around;
+
+    margin-top:15px;
+
+    font-size:14px;
+
+    color:#475569;
+
+}
+
+
+
+
+
+
+
+/* =====================================================
+   AI AGENT PIPELINE
+===================================================== */
+
+
+.section-card {
+
+
+    margin:25px;
+
+}
+
+
+
+
+.agent-grid {
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:15px;
+
+}
+
+
+
+
+.agent {
+
+
+    background:#f8fafc;
+
+    border-left:5px solid #2563eb;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+}
+
+
+
+
+.agent span {
+
+
+    display:block;
+
+    margin-top:10px;
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+
+
+
+
+
+
+/* =====================================================
+   SUMMARY
+===================================================== */
+
+
+.summary-grid {
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+
+
+
+.summary-grid div {
+
+
+    background:#f8fafc;
+
+    padding:20px;
+
+    border-radius:14px;
+
+    text-align:center;
+
+    border-top:4px solid #2563eb;
+
+}
+
+
+
+.summary-grid h3 {
+
+    color:#475569;
+
+    font-size:15px;
+
+}
+
+
+
+.summary-grid p {
+
+
+    margin-top:10px;
+
+    font-size:24px;
+
+    color:#0f766e;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+.analysis-box {
+
+
+    margin-top:20px;
+
+    background:#eff6ff;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    border-left:5px solid #2563eb;
+
+}
+
+
+
+
+
+
+
+/* =====================================================
+   DETAILS SECTIONS
+===================================================== */
+
+
+#hospitalDetails,
+#resourceDetails,
+#evacuationDetails,
+#finalReport {
+
+
+    background:#f8fafc;
+
+    padding:20px;
+
+    border-radius:14px;
+
+    line-height:1.8;
+
+    color:#475569;
+
+}
+
+
+
+
+#hospitalDetails h3 {
+
+    color:#0f766e;
+
+}
+
+
+
+
+
+
+
+/* =====================================================
+   FINAL REPORT
+===================================================== */
+
+
+.final-report {
+
+
+    border-top:5px solid #ef4444;
+
+}
+
+
+
+.final-report h2 {
+
+
+    color:#dc2626;
+
+}
+
+
+
+
+
+
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+
+@media(max-width:1000px){
+
+
+.main-dashboard {
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.input-grid {
+
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.summary-grid {
+
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.map-info {
+
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+
+}
+/* =====================================================
+   HOSPITAL CARDS
+===================================================== */
+
+
+.hospital-card {
+
+    background: #ffffff;
+
+    padding: 15px;
+
+    margin-top: 15px;
+
+    border-radius: 12px;
+
+    border-left: 5px solid #0f766e;
+
+    box-shadow:
+    0 4px 12px rgba(0,0,0,0.08);
+
+}
+
+
+
+.hospital-card h4 {
+
+    color: #0f766e;
+
+    margin-bottom: 8px;
+
+}
+
+
+
+.hospital-card p {
+
+    color: #475569;
+
+    margin: 5px 0;
+
+}

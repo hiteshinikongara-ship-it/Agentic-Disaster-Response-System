@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Agentic AI Disaster Response System
+    </title>
+
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Leaflet Map -->
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <h1>
+        🚨 Agentic AI Disaster Response System
+    </h1>
+
+    <p>
+        Intelligent Disaster Analysis, Rescue Coordination & Emergency Management
+    </p>
+
+</header>
+
+
+
+
+
+<!-- ================= MAIN SECTION ================= -->
+
+
+<section class="main-dashboard">
+
+
+<!-- INPUT PANEL -->
+
+<div class="input-card">
+
+
+<h2>
+<i class="fa-solid fa-location-dot"></i>
+Disaster Information
+</h2>
+
+
+<label>
+Location
+</label>
+
+<input 
+id="location"
+type="text"
+placeholder="Enter disaster location">
+
+
+
+<label>
+Disaster Description
+</label>
+
+<textarea
+id="description"
+rows="5"
+placeholder="Describe the disaster situation">
+</textarea>
+
+
+
+
+<div class="input-grid">
+
+
+<div>
+
+<label>
+Victims
+</label>
+
+<input
+id="victims"
+type="number"
+placeholder="0">
+
+</div>
+
+
+
+<div>
+
+<label>
+Children
+</label>
+
+<input
+id="children"
+type="number"
+placeholder="0">
+
+</div>
+
+
+
+
+<div>
+
+<label>
+Elderly
+</label>
+
+<input
+id="elderly"
+type="number"
+placeholder="0">
+
+</div>
+
+
+</div>
+
+
+
+
+
+<button id="startResponse">
+
+<i class="fa-solid fa-bolt"></i>
+
+Start Response Analysis
+
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- MAP PANEL -->
+
+
+<div class="map-card">
+
+
+<h2>
+
+<i class="fa-solid fa-map"></i>
+
+Live Disaster Map
+
+</h2>
+
+
+
+<div id="map">
+
+</div>
+
+
+
+<div class="map-info">
+
+
+<span>
+🔴 Affected Area
+</span>
+
+
+<span>
+🟢 Safe Zones
+</span>
+
+
+<span>
+🏥 Medical Centers
+</span>
+
+
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ================= AI PIPELINE ================= -->
+
+
+<section class="section-card">
+
+
+<h2>
+🧠 AI Agent Execution
+</h2>
+
+
+
+<div class="agent-grid">
+
+
+<div class="agent">
+🧠 Disaster Analysis
+<span id="analysisStatus">
+Waiting
+</span>
+</div>
+
+
+<div class="agent">
+⚠ Severity Assessment
+<span id="severityStatus">
+Waiting
+</span>
+</div>
+
+
+<div class="agent">
+📦 Resource Allocation
+<span id="resourceStatus">
+Waiting
+</span>
+</div>
+
+
+<div class="agent">
+🚑 Rescue Coordination
+<span id="rescueStatus">
+Waiting
+</span>
+</div>
+
+
+<div class="agent">
+🏥 Medical Assistance
+<span id="medicalStatus">
+Waiting
+</span>
+</div>
+
+
+<div class="agent">
+📍 Evacuation Planning
+<span id="evacuationStatus">
+Waiting
+</span>
+</div>
+
+
+<div class="agent">
+🔔 Notification
+<span id="notificationStatus">
+Waiting
+</span>
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ================= ANALYSIS SUMMARY ================= -->
+
+
+<section class="section-card">
+
+
+<h2>
+📋 AI Analysis Summary
+</h2>
+
+
+
+<div class="summary-grid">
+
+
+<div>
+<h3>
+Disaster Type
+</h3>
+
+<p id="disasterType">
+-
+</p>
+
+</div>
+
+
+
+
+<div>
+
+<h3>
+Severity
+</h3>
+
+<p id="severity">
+-
+</p>
+
+</div>
+
+
+
+
+
+<div>
+
+<h3>
+Priority
+</h3>
+
+<p id="priority">
+-
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+
+<div class="analysis-box">
+
+
+<h3>
+AI Reasoning
+</h3>
+
+
+<p id="reasoning">
+
+Waiting for analysis...
+
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= HOSPITAL DETAILS ================= -->
+
+
+<section class="section-card">
+
+
+<h2>
+🏥 Medical & Hospital Support
+</h2>
+
+
+
+<div id="hospitalDetails">
+
+
+<p>
+Hospital recommendations will appear after analysis.
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ================= RESOURCE PLAN ================= -->
+
+
+<section class="section-card">
+
+
+<h2>
+📦 Resource Allocation
+</h2>
+
+
+
+<div id="resourceDetails">
+
+
+<p>
+Resources will be assigned based on disaster severity.
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ================= EVACUATION ================= -->
+
+
+<section class="section-card">
+
+
+<h2>
+📍 Evacuation Plan & Safe Zones
+</h2>
+
+
+
+<div id="evacuationDetails">
+
+
+<p>
+Safe zones will be generated after analysis.
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ================= FINAL REPORT ================= -->
+
+
+<section class="section-card final-report">
+
+
+<h2>
+🚨 Final AI Response Report
+</h2>
+
+
+
+<div id="finalReport">
+
+
+<p>
+Complete emergency response report will appear here.
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>
